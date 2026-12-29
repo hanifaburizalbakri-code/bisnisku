@@ -10,7 +10,7 @@ window.LINK = {
   "email": "bisnisku.support@gmail.com",
   "tombol": [
     {
-      "judul": "threads",
+      "judul": "Threads",
       "link": "https://www.threads.com/@bisniskukasir"
     }
   ]
